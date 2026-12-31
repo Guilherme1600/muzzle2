@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <!-- 1.7 (Waylith): the engine loads GLSL sources from 1.7/Shaders and compiles them,
+       replacing the precompiled Unity AssetBundle shaders of 1.4-1.6 -->
+  <ShaderDef>
+    <defName>MuzzleFlashAnimatedAdditive</defName>
+    <shaderProgram>
+      <vertexShaderFileName>MuzzleFlash.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>MuzzleFlash.frag.glsl</fragmentShaderFileName>
+      <blendMode>Additive</blendMode>
+      <depthWrite>false</depthWrite>
+      <renderQueue>3151</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+</Defs>
