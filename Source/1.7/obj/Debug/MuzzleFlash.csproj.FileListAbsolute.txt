@@ -1,0 +1,14 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\1.7\Assemblies\MuzzleFlash.deps.json
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\1.7\Assemblies\MuzzleFlash.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\1.7\Assemblies\MuzzleFlash.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.sourcelink.json
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFl.98109966.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\refint\MuzzleFlash.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\MuzzleFlash.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Rimworld-Mod-Muzzle_Flash\Source\1.7\obj\Debug\ref\MuzzleFlash.dll
